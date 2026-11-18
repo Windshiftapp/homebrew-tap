@@ -1,30 +1,30 @@
 class Ws < Formula
   desc "Command-line client for Windshift work management and test tracking"
   homepage "https://windshift.sh"
-  version "0.9.4"
+  version "0.9.5"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/Windshiftapp/core/releases/download/v#{version}/ws-v#{version}-darwin-amd64.tar.gz"
-      sha256 "9360ee5feddf137f4e6ae077945c2292bd45ebff84ad109a0b4a87e207a4a470"
+      sha256 "193b8cff9f264ab678eea1e279c59deea1a5d96cfbf6d60534d9ad1bd84ebbf0"
     end
 
     if Hardware::CPU.arm?
       url "https://github.com/Windshiftapp/core/releases/download/v#{version}/ws-v#{version}-darwin-arm64.tar.gz"
-      sha256 "8ecd7fa4bbfc07fb5976d2f11dfcc7a59be933d1e25fe9b4a01fdb5e4e0fce46"
+      sha256 "d354140361492120dc188a472cfe4aa36aa8b26a3b34580cb27ae3e7046a5cfc"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/Windshiftapp/core/releases/download/v#{version}/ws-v#{version}-linux-amd64.tar.gz"
-      sha256 "423007362d49c8e24a2181d70f3dca4c30752058366a368c19c35fb3ad43b8a8"
+      sha256 "2fd2a5cde01ac1e178cfd12db800cc8a69c8e04eff97ff553ba1e9126ace1a0d"
     end
 
     if Hardware::CPU.arm?
       url "https://github.com/Windshiftapp/core/releases/download/v#{version}/ws-v#{version}-linux-arm64.tar.gz"
-      sha256 "b96355cd56cf1320ea47bc0e1218a5850bee3d99de904ee989599967ad4f23e7"
+      sha256 "1600e5d529d697a37b0f15dec2a19c2166a9f1a59aed60f2512a2bf10142c274"
     end
   end
 
