@@ -45,7 +45,7 @@ ws version
 ## Scope
 
 This tap ships prebuilt release binaries from
-[Windshiftapp/core](https://github.com/Windshiftapp/core/releases), matching the
+[Windshiftapp/windshift](https://github.com/Windshiftapp/windshift/releases), matching the
 published `SHA256SUMS.txt`. It is not part of homebrew-core.
 
 The Windshift server and the desktop app are not distributed here. Use the
