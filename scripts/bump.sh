@@ -15,7 +15,7 @@
 
 set -euo pipefail
 
-REPO="Windshiftapp/core"
+REPO="Windshiftapp/windshift"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 FORMULA="$ROOT/Formula/ws.rb"
 
